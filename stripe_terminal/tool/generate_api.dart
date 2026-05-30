@@ -6,6 +6,9 @@ void main() async {
       apiFile: 'lib/src/platform/terminal_platform.dart',
       extraApiFiles: [
         'lib/src/terminal_exception.dart',
+        'lib/src/models/discovery_filter.dart',
+        'lib/src/models/easy_connect_configuration.dart',
+        'lib/src/models/clear_cached_credentials_result.dart',
       ],
       hostClassSuffix: 'Api',
       packageName: 'mek_stripe_terminal',
